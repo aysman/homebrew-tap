@@ -19,7 +19,7 @@ cask "ghostsocket" do
 
   zap trash: [
     "~/Library/Application Support/GhostSocket",
-    "~/Library/Preferences/ro.cremenescu.GhostSocket.plist",
-    "~/Library/Caches/ro.cremenescu.GhostSocket",
+    "~/Library/Preferences/pl.aysman.GhostSocket.plist",
+    "~/Library/Caches/pl.aysman.GhostSocket",
   ]
 end
