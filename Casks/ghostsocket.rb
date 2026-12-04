@@ -11,10 +11,6 @@ cask "ghostsocket" do
 
   app "GhostSocket.app"
 
-  postflight_steps do
-    system "/usr/bin/xattr", "-cr", "/Applications/GhostSocket.app"
-  end
-
   zap trash: [
     "~/Library/Application Support/GhostSocket",
     "~/Library/Preferences/pl.aysman.GhostSocket.plist",
