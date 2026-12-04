@@ -13,7 +13,7 @@ cask "ghostsocket" do
 
   postflight_steps do
     system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/GhostSocket.app"],
+                   args: ["-cr", "/Applications/GhostSocket.app"],
                    sudo: false
   end
 
