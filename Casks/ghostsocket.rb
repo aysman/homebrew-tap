@@ -1,6 +1,6 @@
 cask "ghostsocket" do
-  version "2.1.5"
-  sha256 "0884294d424a4a0312c440f32423690d0632507378404f27b48ffc2e0b3cea69"
+  version "2.1.6"
+  sha256 "885bb61e2c7b2b3dcd265efef48f6d1e7d16f8055337e6f8d7287847caabc968"
 
   url "https://github.com/aysman/GhostSocket-releases/releases/download/v#{version}/GhostSocket-#{version}.dmg"
   name "GhostSocket"
